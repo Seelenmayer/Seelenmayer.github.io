@@ -22,7 +22,7 @@ const projects = {
 	"Blender_Modeling": {
 		title: "Blender Modeling",
 		image: "Portfolio/Blender_Modeling/tinybanner.jpg",
-		page: 0
+		page: 1
 	},
 	"Web_Development": {
 		title: "Web Development",
@@ -36,17 +36,7 @@ const projects = {
 	},
 	"Classroom": {
 		title: "Classroom",
-		image: "Portfolio/Classroom/tinnybanner.jpg",
-		page: 1
-	},
-	"Miscellaneous": {
-		title: "Miscellaneous",
-		image: "Portfolio/Miscellaneous/tinybanner.jpg",
-		page: 1
-	},
-	"Japanese": {
-		title: "Japanese",
-		image: "Portfolio/Japanese/tinybanner.jpg",
+		image: "Portfolio/Classroom/tinybanner.jpg",
 		page: 1
 	},
 	"Assembly_and_Hardware": {
@@ -72,11 +62,16 @@ const projects = {
 	"Bridge_Project": {
 		title: "Bridge Project",
 		image: "Portfolio/Bridge_Project/tinybanner.jpg",
-		page: 2
+		page: 3
 	},
-	"Maxs_Mushrooms": {
-		title: "Maxs Mushrooms",
-		image: "Portfolio/Maxs_Mushrooms/tinybanner.jpg",
+	"Miscellaneous": {
+		title: "Miscellaneous",
+		image: "Portfolio/Miscellaneous/tinybanner.jpg",
+		page: 3
+	},
+	"Japanese": {
+		title: "Japanese",
+		image: "Portfolio/Japanese/tinybanner.jpg",
 		page: 3
 	},
 	"Music": {
@@ -84,9 +79,14 @@ const projects = {
 		image: "Portfolio/Music/tinybanner.jpg",
 		page: 3
 	},
+	"Maxs_Mushrooms": {
+		title: "Maxs Mushrooms",
+		image: "Portfolio/Maxs_Mushrooms/tinybanner.jpg",
+		page: 4
+	},
 };
 
-const projectsPerPage = 5;	// Hardcoded solution - requires changing the projects const.
+const projectsPerPage = 4;	// Hardcoded solution - requires changing the projects const.
 const projectKeys = Object.keys(projects);
 let currentPage = getLastViewedPage();
 
