@@ -19,55 +19,60 @@ const projects = {
 		image: "Portfolio/Game_Jams/tinybanner.jpg",
 		page: 0
 	},
-	"Assembly_and_Hardware": {
-		title: "Assembly and Hardware",
-		image: "Portfolio/Assembly_and_Hardware/tinybanner.jpg",
-		page: 1
-	},
-	"Virtual_Machines_and_Networks": {
-		title: "Virtual Machines and Networks",
-		image: "Portfolio/Virtual_Machines_and_Networks/tinybanner.jpg",
-		page: 1
-	},
-	"Compilers_and_Processes": {
-		title: "Compilers and Processes",
-		image: "Portfolio/Compilers_and_Processes/tinybanner.jpg",
-		page: 1
-	},
-	"Datastructures_and_Algorithms": {
-		title: "Datastructures and Algorithms",
-		image: "Portfolio/Datastructures_and_Algorithms/tinybanner.jpg",
-		page: 1
-	},
 	"Blender_Modeling": {
 		title: "Blender Modeling",
 		image: "Portfolio/Blender_Modeling/tinybanner.jpg",
-		page: 2
+		page: 0
 	},
 	"Web_Development": {
 		title: "Web Development",
 		image: "Portfolio/Web_Development/tinybanner.jpg",
-		page: 2
+		page: 1
 	},
 	"Mathematics": {
 		title: "Mathematics",
 		image: "Portfolio/Mathematics/tinybanner.jpg",
+		page: 1
+	},
+	"Classroom": {
+		title: "Classroom",
+		image: "Portfolio/Classroom/tinnybanner.jpg",
+		page: 1
+	},
+	"Miscellaneous": {
+		title: "Miscellaneous",
+		image: "Portfolio/Miscellaneous/tinybanner.jpg",
+		page: 1
+	},
+	"Japanese": {
+		title: "Japanese",
+		image: "Portfolio/Japanese/tinybanner.jpg",
+		page: 1
+	},
+	"Assembly_and_Hardware": {
+		title: "Assembly and Hardware",
+		image: "Portfolio/Assembly_and_Hardware/tinybanner.jpg",
+		page: 2
+	},
+	"Virtual_Machines_and_Networks": {
+		title: "Virtual Machines and Networks",
+		image: "Portfolio/Virtual_Machines_and_Networks/tinybanner.jpg",
+		page: 2
+	},
+	"Compilers_and_Processes": {
+		title: "Compilers and Processes",
+		image: "Portfolio/Compilers_and_Processes/tinybanner.jpg",
+		page: 2
+	},
+	"Datastructures_and_Algorithms": {
+		title: "Datastructures and Algorithms",
+		image: "Portfolio/Datastructures_and_Algorithms/tinybanner.jpg",
 		page: 2
 	},
 	"Bridge_Project": {
 		title: "Bridge Project",
 		image: "Portfolio/Bridge_Project/tinybanner.jpg",
 		page: 2
-	},
-	"Miscellaneous": {
-		title: "Miscellaneous",
-		image: "Portfolio/Miscellaneous/tinybanner.jpg",
-		page: 3
-	},
-	"Japanese": {
-		title: "Japanese",
-		image: "Portfolio/Japanese/tinybanner.jpg",
-		page: 3
 	},
 	"Maxs_Mushrooms": {
 		title: "Maxs Mushrooms",
@@ -81,7 +86,7 @@ const projects = {
 	},
 };
 
-const projectsPerPage = 4;	// Hardcoded solution - requires changing the projects const page field.
+const projectsPerPage = 5;	// Hardcoded solution - requires changing the projects const.
 const projectKeys = Object.keys(projects);
 let currentPage = getLastViewedPage();
 
